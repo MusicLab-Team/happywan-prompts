@@ -1,0 +1,13 @@
+Continue from the last frame of the source clip — no cut, one continuous camera move.
+
+The camera pulls back and rises slowly and steadily. The subject keeps moving and shrinks into a small element in frame, while the frame opens outward from the cloud tops to show the city it is flying over: clusters of tall spire towers standing on and between the clouds, some on wide floating platforms with lit windows, thin traffic lanes of tiny lights running between them, service spires and antenna masts, wisps of cloud drifting between the buildings, and one long highway of light curving away toward the horizon.
+
+Stay at city scale: a wide landscape of towers and cloud with the horizon and a soft atmospheric band — this is a city on a planet, not the planet seen from space.
+
+The move is gentle and majestic: a single slow pull-out, no snap zoom, no whip, no cut. By the last frame the subject is a small element in a wide city landscape.
+
+Locks: same palette and same sun direction as the source; keep the look of anything that appears in both the source and the new part unchanged.
+
+Audio design: the engine of the subject thinning out with distance, wind losing energy, a faint hum of a large city below, distant traffic; no music melody, no dialogue.
+
+Negative constraints: no cut, no fast zoom, no scene change, no duplicated subjects, no text or logos, no camera shake, do not show the whole planet from space.

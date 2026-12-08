@@ -1,0 +1,14 @@
+Generate a 5-second video using the input image as the first frame: a photoreal movie key-art poster of a marble Spartan rider on a marble warhorse, and during the shot the poster becomes reality. One continuous camera move, no cuts.
+
+Poster-to-reality rule, which is the point of this clip: the first frames are exactly the poster — flat charcoal backdrop, faint grid, translucent huge lettering. As the horse rears and they break into a gallop, the lettering dissolves: the huge word first thins and breaks into drifting dust from its cropped edges inward, then the letterspaced line and the small paragraph crumble and are carried off by wind; at the same time the flat backdrop gains real depth, resolving into a storm-lit dusty plain with a horizon, and the marble surfaces crack open into living weathered bronze and horsehide. By the last frame nothing of the poster remains — no letters, no grid, no flat backdrop.
+
+Beats:
+[0-1.4s] Still the poster: dust motes drift through the light shaft, his gloved fist closes on the rein, the horse's lowered head lifts, a few strands of the gold crest stir.
+[1.4-3.2s] The horse rears up on both hind legs and strikes the air with its forelegs, and the rider leans back to haul on the rein; as the forelegs come up, the huge word starts to come apart into dust at its edges and the flat grid backdrop begins to slide with real parallax behind them.
+[3.2-5s] The forelegs slam down and they lunge forward into a gallop; the last letters break into ash and stream away, the backdrop resolves into a real dusty plain under a storm-lit sky, the marble gives way to bronze and hide, the camera tracks low beside them through the dust, and the frame holds on them galloping.
+
+Locks: keep the pair's identity, the helmet and crest, the cloak, the spear and the horse's tack as in the input image; keep the cool bronze-and-charcoal palette at the start.
+
+Audio design: stone grinding and cracking, a leather rein snapping taut, the horse's scream as it rears, four hooves hitting gravel, wind and a low drone under it; no dialogue, no music melody.
+
+Negative constraints: no hard cuts; the lettering must never re-form and must be entirely gone by the end; no new text or numbers; no logo; no slow motion; no camera shake; no extra characters or animals; the horse's anatomy must stay correct while rearing and galloping.
